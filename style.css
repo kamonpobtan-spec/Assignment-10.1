@@ -1,0 +1,114 @@
+/* --- Global Styles --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+li { list-style-type: none; }
+a { color: #333; text-decoration: none; }
+img { width: 100%; height: auto; display: block; }
+body { font-family: 'Roboto Condensed', sans-serif; }
+
+/* --- Header --- */
+#headerInner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+nav ul { display: flex; gap: 20px; }
+nav ul li a { font-size: 18px; transition: 0.3s; }
+nav ul li a:hover { color: #a17c5e; }
+
+.button {
+  background-color: #dcb12f;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 5px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+/* --- Carousel Style (หน้า 12) --- */
+.carousel-item {
+  height: 500px;
+  background-size: cover;
+  background-position: center;
+}
+
+/* กำหนดภาพพื้นหลัง 3 รูป (หน้า 12) */
+.carousel-image-1 { background-image: url('images/pic14.jpg'); }
+.carousel-image-2 { background-image: url('images/pic13.jpg'); }
+.carousel-image-3 { background-image: url('images/pic10.jpg'); }
+
+/* ปรับแต่ง h1 ใน Carousel Caption (หน้า 4) */
+.carousel-caption h1 {
+  color: white;       /* สีขาว */
+  font-weight: bold;  /* ตัวหนา */
+  font-size: 40px;    /* ขนาด 40px */
+}
+
+/* --- Main Layout --- */
+#contents {
+  max-width: 1200px;
+  margin: 50px auto 100px;
+  display: flex;
+  gap: 50px;
+  padding: 0 20px;
+}
+
+#menu { width: 70%; }
+#menu h2 { text-align: center; margin-bottom: 25px; }
+#menu ul { display: flex; flex-wrap: wrap; gap: 20px; }
+#menu li { width: calc(33.33% - 14px); text-align: center; position: relative; transition: 0.3s; }
+#menu li:hover { transform: scale(1.05); }
+
+/* สัญลักษณ์ NEW */
+#menu .new::before {
+  content: "NEW";
+  color: #fff;
+  background-color: #B01717;
+  padding: 5px 10px;
+  position: absolute;
+  top: 10px; left: 10px;
+  font-weight: bold;
+  font-size: 12px;
+  border-radius: 3px;
+  z-index: 1;
+}
+
+/* --- Information Box --- */
+#info {
+  width: 30%;
+  background-color: #f8f3f0;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+#info h2 { font-size: 22px; margin-bottom: 20px; text-align: center; }
+#info li { border-bottom: 1px dashed #d0baa8; padding: 10px 0; }
+#info span { font-weight: bold; color: #5a412d; }
+
+/* --- Footer --- */
+footer {
+  background-color: #5a412d;
+  color: white;
+  padding: 30px 0;
+}
+
+#footerInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+#footerInner ul { display: flex; gap: 25px; }
+#footerInner a { color: #fff; font-size: 14px; }
